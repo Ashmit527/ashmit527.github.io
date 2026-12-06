@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashmit Kumar – ML, LLMs and Quant Finance</title>
+<meta name="description" content="Ashmit Kumar, B.Tech student at IIT Roorkee. Projects in LLM finetuning, RAG and agents, options modelling and desktop software.">
+<style>
+:root{--bg:#fafaf7;--ink:#17181a;--mute:#5e6168;--line:#dcdcd5;--acc:#1f4fd8}
+@media(prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecece8;--mute:#9a9ca3;--line:#2b2d31;--acc:#7da2ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:2.1rem;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+.lead{color:var(--mute);margin:0 0 18px}
+a{color:var(--acc);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 8px}
+h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin:48px 0 14px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.p{padding:16px 0;border-bottom:1px solid var(--line)}
+.p:last-child{border:0}
+.p h3{margin:0;font-size:1.08rem}
+.tags{color:var(--mute);font-size:.86rem;margin:2px 0 6px}
+.p p{margin:4px 0}
+ul{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+@media(max-width:600px){.two{grid-template-columns:1fr}h1{font-size:1.7rem}}
+footer{margin-top:56px;color:var(--mute);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Ashmit Kumar</h1>
+<p class="lead">First-year B.Tech student in Chemical Engineering at IIT Roorkee. I build and study machine-learning systems: LLM finetuning, retrieval and agents, and quantitative models for options.</p>
+<div class="links">
+<a href="mailto:ashmit66527@gmail.com">ashmit66527@gmail.com</a>
+<a href="https://github.com/Ashmit527">GitHub</a>
+<a href="https://www.linkedin.com/in/ashmit-kumar-99741a308/">LinkedIn</a>
+</div>
+
+<h2>Projects</h2>
+
+<div class="p">
+<h3><a href="https://github.com/Ashmit527/llm-learning-dynamics-mini-repro">Learning Dynamics of LLM Finetuning, mini reproduction</a></h3>
+<div class="tags">Python · PyTorch · Pythia-70M</div>
+<p>Reproduces the SFT and DPO experiments from Ren and Sutherland (ICLR 2025) on a 70M-parameter model, with 320 Anthropic HH pairs on a 4 GB laptop GPU. All six trends from the paper appear across three seeds. For example, DPO pushes the rejected response's log-probability down by about 105, and the chosen response's log-probability also drops.</p>
+<p>Includes a Base vs Extend comparison, and the write-up states what the small scale cannot show.</p>
+</div>
+
+<div class="p">
+<h3><a href="https://github.com/Ashmit527/IV-Surface-Prediction-model">Nifty50 implied-volatility surface completion</a></h3>
+<div class="tags">Python · SciPy · XGBoost</div>
+<p>Fills missing points on an options IV surface with PCHIP interpolation in log-moneyness, then corrects the residual error with XGBoost, using separate Call and Put models and a tuned damping factor. Kaggle private-leaderboard RMSE 4.63×10<sup>−5</sup> (Finance Club Open Project).</p>
+</div>
+
+<div class="p">
+<h3><a href="https://github.com/Ashmit527/AI-Trading-Research-Assistant">AI Trading Research Assistant</a></h3>
+<div class="tags">Python · FAISS · Ollama · FastAPI · Docker</div>
+<p>A local RAG and tool-using agent that answers questions about NSE-listed companies from annual reports and live market data. A calculator tool does the arithmetic, and a grounding check catches invented numbers before they reach the answer. The README lists what works and what does not, including a 72% retrieval accuracy on a 25-question set.</p>
+</div>
+
+<div class="p">
+<h3><a href="https://github.com/Ashmit527/vestor-releases">Vestor, offline-first inventory and billing app</a></h3>
+<div class="tags">Rust · Tauri · TypeScript · Cloudflare Workers</div>
+<p>A desktop app for small retail shops, with an AI assistant that works through guarded tools, an undo journal and approval steps. A Cloudflare Worker holds the AI keys and usage limits so no secrets ship in the app. Nine tagged releases with signed installers and auto-update. The source is private.</p>
+</div>
+
+<div class="p">
+<h3><a href="https://github.com/Ashmit527/Particle_Detection">Particle detection and packing fraction</a></h3>
+<div class="tags">Python · Cellpose · scikit-image</div>
+<p>Counts and sizes thousands of touching particles with instance segmentation, calibrates scale from a ruler in the image, and estimates the packing fraction.</p>
+</div>
+
+<div class="p">
+<h3><a href="https://github.com/Ashmit527/FeedBack-Classifier">Customer feedback classifier</a></h3>
+<div class="tags">Python · PyTorch · scikit-learn</div>
+<p>A multi-task network that predicts product area, issue type and severity from complaint text, with a similarity-based fallback when the model is unsure.</p>
+</div>
+
+<h2>Learning</h2>
+<div class="two">
+<div>
+<strong>Courses</strong>
+<ul>
+<li>Machine Learning Specialization (Andrew Ng)</li>
+<li>Stanford CS229 and CS230</li>
+<li>Stanford CME 295, Transformers and LLMs</li>
+<li>Michigan EECS 498, Deep Learning for Computer Vision (in progress)</li>
+<li>CampusX 100 Days of ML and of Deep Learning</li>
+<li>Harvard Stat 110, MIT 18.06</li>
+<li>Zerodha Varsity, Modules 1 to 6</li>
+</ul>
+</div>
+<div>
+<strong>Papers read</strong>
+<ul>
+<li>LoRA</li>
+<li>DeepSeekMoE</li>
+<li>Chain-of-thought prompting</li>
+<li>InstructGPT</li>
+<li>DPO, PPO, TRPO, GAE, GRPO</li>
+</ul>
+</div>
+</div>
+
+<h2>Looking for</h2>
+<p>An internship at an early-stage team working on LLMs, reinforcement learning, or ML for finance. I want to see how a small company builds and grows a product, and I can work remotely. The best way to reach me is by email.</p>
+
+<footer>IIT Roorkee, B.Tech Chemical Engineering, 2025 to 2029.</footer>
+</main>
+</body>
+</html>
