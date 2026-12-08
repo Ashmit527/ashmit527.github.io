@@ -41,38 +41,38 @@ footer{margin-top:56px;color:var(--mute);font-size:.85rem}
 <h2>Projects</h2>
 
 <div class="p">
-<h3><a href="https://github.com/Ashmit527/llm-learning-dynamics-mini-repro">Learning Dynamics of LLM Finetuning, mini reproduction</a></h3>
+<h3><a href="https://github.com/Ashmit527/llm-finetuning-dynamics-sft-dpo">Learning Dynamics of LLM Finetuning, mini reproduction</a></h3>
 <div class="tags">Python · PyTorch · Pythia-70M</div>
 <p>Reproduces the SFT and DPO experiments from Ren and Sutherland (ICLR 2025) on a 70M-parameter model, with 320 Anthropic HH pairs on a 4 GB laptop GPU. All six trends from the paper appear across three seeds. For example, DPO pushes the rejected response's log-probability down by about 105, and the chosen response's log-probability also drops.</p>
 <p>Includes a Base vs Extend comparison, and the write-up states what the small scale cannot show.</p>
 </div>
 
 <div class="p">
-<h3><a href="https://github.com/Ashmit527/IV-Surface-Prediction-model">Nifty50 implied-volatility surface completion</a></h3>
+<h3><a href="https://github.com/Ashmit527/nifty50-iv-surface-completion">Nifty50 implied-volatility surface completion</a></h3>
 <div class="tags">Python · SciPy · XGBoost</div>
 <p>Fills missing points on an options IV surface with PCHIP interpolation in log-moneyness, then corrects the residual error with XGBoost, using separate Call and Put models and a tuned damping factor. Kaggle private-leaderboard RMSE 4.63×10<sup>−5</sup> (Finance Club Open Project).</p>
 </div>
 
 <div class="p">
-<h3><a href="https://github.com/Ashmit527/AI-Trading-Research-Assistant">AI Trading Research Assistant</a></h3>
+<h3><a href="https://github.com/Ashmit527/llm-rag-agent-financial-research">AI Trading Research Assistant</a></h3>
 <div class="tags">Python · FAISS · Ollama · FastAPI · Docker</div>
 <p>A local RAG and tool-using agent that answers questions about NSE-listed companies from annual reports and live market data. A calculator tool does the arithmetic, and a grounding check catches invented numbers before they reach the answer. The README lists what works and what does not, including a 72% retrieval accuracy on a 25-question set.</p>
 </div>
 
 <div class="p">
-<h3><a href="https://github.com/Ashmit527/vestor-releases">Vestor, offline-first inventory and billing app</a></h3>
+<h3><a href="https://github.com/Ashmit527/vestor-desktop-releases">Vestor, offline-first inventory and billing app</a></h3>
 <div class="tags">Rust · Tauri · TypeScript · Cloudflare Workers</div>
 <p>A desktop app for small retail shops, with an AI assistant that works through guarded tools, an undo journal and approval steps. A Cloudflare Worker holds the AI keys and usage limits so no secrets ship in the app. Nine tagged releases with signed installers and auto-update. The source is private.</p>
 </div>
 
 <div class="p">
-<h3><a href="https://github.com/Ashmit527/Particle_Detection">Particle detection and packing fraction</a></h3>
+<h3><a href="https://github.com/Ashmit527/cellpose-particle-segmentation-packing-fraction">Particle detection and packing fraction</a></h3>
 <div class="tags">Python · Cellpose · scikit-image</div>
 <p>Counts and sizes thousands of touching particles with instance segmentation, calibrates scale from a ruler in the image, and estimates the packing fraction.</p>
 </div>
 
 <div class="p">
-<h3><a href="https://github.com/Ashmit527/FeedBack-Classifier">Customer feedback classifier</a></h3>
+<h3><a href="https://github.com/Ashmit527/multitask-nlp-complaint-classifier">Customer feedback classifier</a></h3>
 <div class="tags">Python · PyTorch · scikit-learn</div>
 <p>A multi-task network that predicts product area, issue type and severity from complaint text, with a similarity-based fallback when the model is unsure.</p>
 </div>
