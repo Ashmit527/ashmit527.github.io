@@ -43,8 +43,8 @@ footer{margin-top:56px;color:var(--mute);font-size:.85rem}
 <div class="p">
 <h3><a href="https://github.com/Ashmit527/llm-finetuning-dynamics-pythia70m">LLM Finetuning Dynamics: SFT and DPO</a></h3>
 <div class="tags">Python · PyTorch · Pythia-70M</div>
-<p>Reproduces the SFT and DPO experiments from Ren and Sutherland (ICLR 2025) on a 70M-parameter model, with 320 Anthropic HH pairs on a 4 GB laptop GPU. All six trends from the paper appear across three seeds. For example, DPO pushes the rejected response's log-probability down by about 105, and the chosen response's log-probability also drops.</p>
-<p>Includes a Base vs Extend comparison, and the write-up states what the small scale cannot show.</p>
+<p>Reproduces the learning-dynamics analysis of Ren and Sutherland (ICLR 2025) on a 70M-parameter model, with 320 Anthropic HH pairs on a 4 GB laptop GPU, tracking the log-probability of 11 response types. SFT shows the hallucination signal (+52.3 on another question's answer versus &minus;7.1 on an unseen one), and DPO shows squeezing: the chosen response falls by 27.6 while the rejected one falls by 93.4.</p>
+<p>It then tests the paper's proposed fix with a matched-progress comparison over four seeds. The fix looks protective at equal epochs, but at equal rejected-response level or preference gap the chosen response is lower with it, about 1.7&times; more lost per unit of rejected-response log-probability once that is below &minus;84. The cause is left open, and the write-up states what the small scale cannot show.</p>
 </div>
 
 <div class="p">
